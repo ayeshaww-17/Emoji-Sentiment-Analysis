@@ -11,7 +11,7 @@ Variant III: Emojis were converted using our customized EMOJIXT sentiment dictio
 Five machine learning classifiers (Logistic Regression, Naive Bayes, Random Forest, SVM, and BERT) were evaluated across all three variants.
 # Comparative Analysis
 The performance of our implemented models was compared with the results reported in the research paper Sentiment Analysis of Emoji Fused Reviews Using Machine Learning and BERT.The comparison showed the following findings:
-## Comparative Analysis: Our Implementation vs. Reference Paper
+## My Implementation vs. Reference Paper
 
 
 | Model | Our Variant I | Our Variant II | Our Variant III | Paper Variant I | Paper Variant II | Paper Variant III | Diff. Variant I | Diff. Variant II | Diff. Variant III |
